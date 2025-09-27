@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="API Suite" parallel="classes" thread-count="3">
+    <test name="Smoke">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="restfulPetStore.api.tests.smoke.PetSmokeTests"/>
+            <class name="restfulPetStore.api.tests.smoke.JsonSchemaValidationTests"/>
+        </classes>
+    </test>
+</suite>
